@@ -5,7 +5,7 @@ function App() {
     <div style={{ backgroundColor: '#121212', minHeight: '100vh', padding: '20px' }}>
       <header style={{ textAlign: 'center', color: 'white', marginBottom: '40px' }}>
         <h1>Meu Portfólio de Atividades</h1>
-        <p>Desenvolvedor: Guxta Peres</p>
+        <p>Desenvolvedor: Gustavo Peres</p>
       </header>
 
       <main>
